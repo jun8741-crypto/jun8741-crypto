@@ -1,9 +1,14 @@
 #!/usr/bin/env bash
 # GitHub 프로필 대문 README를 용도별 버전으로 전환한다.
 #
+#   ./switch-profile.sh common # 공통 — 어느 지원처에서 봐도 어긋나지 않는 기본 (권장)
 #   ./switch-profile.sh rnd    # 정부 R&D 과제 기획·수행 버전
 #   ./switch-profile.sh ds     # 데이터 사이언티스트 버전
 #   ./switch-profile.sh        # 현재 어느 버전인지 확인만
+#
+# 기본은 common 이다. 지원처마다 variant 를 갈아끼우면 한 번에 한 곳만 맞고 나머지는
+# 어긋난다. 실제로 여러 곳에 동시에 지원하면 링크는 한 벌이라 모두 같은 화면을 본다.
+# ds·rnd 는 특정 직군 한 곳에만 집중할 때 쓴다.
 #
 # variants/ 안의 원본을 README.md로 복사할 뿐이라 언제든 되돌릴 수 있다.
 # 커밋·푸시는 확인 후 직접 하거나 --push 를 붙인다.
@@ -11,7 +16,8 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-VARIANTS=(ds rnd)
+VARIANTS=(common ds rnd)
+LABEL_common="공통 (지원처 무관 기본)"
 LABEL_ds="데이터 사이언티스트"
 LABEL_rnd="정부 R&D 과제 기획·수행"
 
