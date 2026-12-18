@@ -20,7 +20,7 @@
 
 | 프로젝트 | 분야 | 성과 |
 |---|---|---|
-| [**KiniQ — 만성콩팥병(CKD) 생활습관 관리**](https://github.com/jun8741-crypto/kiniq) | 디지털 헬스케어 · **기업연계** | LangGraph 기반 **Self-corrective RAG 챗봇** · CKD 예측 **AUROC 0.906** · 주강사 "상용 서비스 수준" 평가 |
+| [**KiniQ — 만성콩팥병(CKD) 생활습관 관리**](https://github.com/jun8741-crypto/kiniq) | 디지털 헬스케어 · **기업연계** | LangGraph 기반 **Self-corrective RAG 챗봇** · CKD 예측 **AUROC 0.906** |
 | [**알루미늄 합금 현미경 이미지 상 분할**](https://github.com/jun8741-crypto/komap2026-aluminum-phase-segmentation) | 소재 · 컴퓨터 비전 (개인 참가) | 2026 KoMaP AI 경진대회 · 광학현미경 이미지를 4개 상으로 분할 · 경계는 분할 신경망, 초정·공정 Si는 연결 영역 단위로 판정 · 검증 mIoU **77.49** |
 | [**난임 임신 성공 예측**](https://github.com/jun8741-crypto/fertility-prediction) | 임상 데이터 (25만 건) | 🏆 **해커톤 2등** · 마감 D-1에 검증 누수를 발견해 결과를 폐기하고 재구축 |
 | [**GeneStarter — 반려견 유전질환 분석**](https://github.com/jun8741-crypto/gene-starter) | 바이오·유전체 (4,500만 변이) | 🏆 **우수상(2등)** · 변이 좌표가 6종 게놈 어셈블리에 흩어진 함정을 LiftOver로 통일 |
@@ -34,7 +34,7 @@
 - **BNNT 이중 성장 메커니즘 규명** (박사 연구) — 고온·고압 레이저 어블레이션, 고속 카메라·광방출분광으로 성장 과정 관찰
 - **HR-TEM · Cryo-TEM** 주력 — Cryo-TEM은 2021년 구축 이후 약 3년간 전담 운영(시료 전처리·촬영·분석실·매뉴얼·예약체계)
 - 전기방사 나노섬유 · 광촉매 소재 · TEM/STEM-EDS · EELS · XPS · XRD · Raman 통합 해석
-- 대표 논문 — *Dual growth mode of BNNT* (Sci. Rep. 2020) · *ZnO on electrospun membrane* (JCIS 2018) · *In situ TEM of perovskite degradation* (Nano Energy 2020)
+- 대표 논문 — *Dual growth mode of BNNT* (Sci. Rep. 2019) · *ZnO on electrospun membrane* (JCIS 2018) · *In situ TEM of perovskite degradation* (Nano Energy 2020)
 
 ---
 
@@ -43,7 +43,7 @@
 | 사업 | 기간 | 역할 | 규모 |
 |---|---|---|---|
 | 산업부 **산업혁신기반구축사업** — 메카노바이오활성소재 혁신의료기기 실증센터 | 2023.01 – 2025.03 | **책임연구원** | 총사업비 222억 · 사업 목표 22종(재직 중 11종 구축) |
-| 산업부 **시스템산업거점기관지원사업** — 중재적메카노바이오 기술융합 연구센터 | 2019.09 – 2022.12 | **책임연구원** | 총사업비 171억 · 장비 26종 |
+| 산업부 **시스템산업거점기관지원사업** — 중재적메카노바이오 기술융합 연구센터 | 2019.09 – 2022.12 | **선임연구원** | 총사업비 171억 · 장비 26종 |
 | **뇌동맥류 치료용 고순응성 뇌혈관 스텐트 자립화 기술 개발** | 2024.05 – 2025.03 | **연구책임자** | 위탁연구개발기관 |
 | **허혈성뇌졸중 혈전흡입 카테터 개발** (첨단바이오육성 R&D) | 2024.09 – 2025.03 | **과제책임자** | 참여기관 |
 
